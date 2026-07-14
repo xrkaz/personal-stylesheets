@@ -1,25 +1,75 @@
-**My Personal Stylesheets for Stylus**
-<br>View them all at [UserStyles.world](https://userstyles.world/user/kaz)
+# Manami for Nyaa
 
-Not required, but for the best experience, install [uBlock Origin](https://github.com/gorhill/uBlock/#readme).
+> A matte, nano, and minimal userstyle for [Nyaa](https://nyaa.si/).
 
-Don't have Stylus yet?
-<br><a href="https://github.com/openstyles/stylus/#readme"><img src="https://shields.io/badge/Get-Stylus-blue?&style=for-the-badge" alt="Get Stylus"/></a>
+Manami (`/ma'namiʔ/`, “nice” or “beautiful” in Hiligaynon) gives Nyaa a cleaner, denser interface while keeping torrent information easy to scan. It restyles the torrent list, navigation, search, torrent details, comments, forms, and supporting pages with one consistent theme.
 
-|Lunar Duck|Install|
-|:---|:---|
-|[diksiyonaryo.ph](https://userstyles.world/style/322)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F322&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/322.user.css)|
-|[nyaa.si](https://userstyles.world/style/1397)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F1397&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/1397.user.css)|
-|[catbox.moe](https://userstyles.world/style/1479)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F1479&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/1479.user.css)|
-|[kwfdiksiyonaryo.ph](https://userstyles.world/style/2385)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F2385&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/2385.user.css)|
-|[stylus-lang.com](https://userstyles.world/style/3854)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F3854&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/3854.user.css)|
-|[torrentfreak.com](https://userstyles.world/style/4274)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F4274&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/4274.user.css)|
-|[gabbydictionary.com](https://userstyles.world/style/5197)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F5197&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/5197.user.css)|
+![Version](https://img.shields.io/badge/version-4.1.0-193652)
+![License](https://img.shields.io/badge/license-WTFPL-193652)
 
-|AniMixed|Install|
-|:---|:---|
-|[9anime.to](https://userstyles.world/style/7944)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20installs&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F7944&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/7944.user.css)|
+<p align="center">
+  <img src="images/nyaa.si.v4.1.png" alt="Manami's dark torrent list on Nyaa" width="100%">
+</p>
 
-|ルナーダック|インストール|
-|:---|:---|
-|[irasutoya.com](https://userstyles.world/style/6069)|[![Install from UserStyles.world](https://img.shields.io/badge/dynamic/json?color=%23193652&label=UserStyles.world&query=total_installs&suffix=%20インストール&url=https%3A%2F%2Fuserstyles.world%2Fapi%2Fstyle%2Fstats%2F6069&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAADGUlEQVQ4y6WTy29UZRiHn/f7zjkz0+m0nUljOxhKHYo0WpRk6qXEFihuWCDRGFamYSULYyLRuNAlrIxGY1y4UeKiAck0NTECYsQmhXKzDdSmF1o1tJ3UC73NMNO5nPN9Lgr6B/gsfot39Ut+zyuIKJQSAKy1GGP4Dw0oASMQWMCKgLUgAg/zIQJCW1u3Tqf3J3p6utxYrBHP0yUIcmNjWf/y5QsyMXHW5HKrgAuURSUSHfFjr79VGR9f9re2pHYdPvzq1uZm7jQ1UU0mCYKAndPTvKy1vZrLycD1G7Nq4W4u/Gxnw/IHH70nya9O3dBaP5MvbpgjL3Srz1Mpq4IgGBkfl6MNDbKtUGBwyxZqk0nL+jrHl5b0qavXKtFq2XMeS00pMcZUFrOmtmNXpX1qygxkMmxEIs6e9nb9eD6vdtTWqoH+fnVuaEhTX6+fWlmxkZ4eUbFam/v6zJD64403j6qa6Eysqyt8YXqa7zMZCWH5q+KzuHSPS78tkBm9RZDNYlZX+a5cttHtKdcUS5NrX3z5jmOKxRkJh1c0MN/XR3rvXvpvT/DD9Yvc/+xjsAZ5+10yT3Tw4ewdFjo7qQFKiYQHWAcIqYaGOADJJKcbG1krVDj07c+8vzvADyyjv/7EYN9x6jWEq9XN/eLxGBB1AIO1BkBVK0S9EHXhMFeOfcpzQ8Mk8nlG9jxPXIOuVrFaUQLCpYInSkUdILDlctkHKq5HSAQDhBobyWxvRRWLBK3bNkVxHNarhleu9JO7OaLmvIgoICit55ebfxmm7ccz1hj7r1jZdJr57m5MOIw2AQURDo6e48DqHNeefhHEKgVQXFxafPT3MY588pqVuRkeaI0bBHi+jxiDrzSxW7fZd/oEFydnWUm2Otr4jgMQ+nPx/uhLJxjb0etLSysYA9ZiAawB7SGzo8jZk1yavGv93Qe0V1cnRCI1DgDGiAv4O590lFKbt81yYA1WQN2bx+7bz/DJQURBbG2t5u9HmpIC4La0HKzp7T2E72+glQuicF0lWrs8+DlrwKJxHGttqZQNyuVi4fz5b/i//ANWH1Ou13STnwAAAABJRU5ErkJggg==)](https://userstyles.world/api/style/6069.user.css)|
+## Install
+
+1. Install the [Stylus browser extension](https://github.com/openstyles/stylus#releases).
+2. Install Manami from [UserStyles.world](https://userstyles.world/style/1397) or directly from the [userstyle source](https://raw.githubusercontent.com/xrkaz/nyaa-manami/master/nyaa.si.user.css).
+3. Choose your preferred options in Stylus, then confirm the installation.
+
+[![Install from UserStyles.world](https://img.shields.io/badge/Install-UserStyles.world-193652?style=for-the-badge)](https://userstyles.world/style/1397)
+[![Get Stylus](https://img.shields.io/badge/Get-Stylus-2d7dd2?style=for-the-badge)](https://github.com/openstyles/stylus#releases)
+
+## Features
+
+- A cohesive dark theme for the torrent index, torrent details, user searches, comments, upload form, login, help, and rules pages.
+- A compact, high-contrast torrent list with clearer seed, leech, trusted, and remake states.
+- Optional row striping, status colors, hover highlighting, and compact table spacing.
+- Restyled navigation, search controls, dropdowns, buttons, forms, panels, pagination, alerts, and Markdown previews.
+- Default and compact comment layouts, configurable avatar shapes, and highlighted linked comments.
+- Optional sticky navigation and a thin scrollbar for easier browsing through long result pages.
+- Responsive table treatment for narrower screens and an optional wider desktop layout.
+- Built-in Hanken Grotesk, Geist, and Inter font presets, plus support for a custom font.
+- Detection of Nyaa's built-in dark theme, with an on-page prompt to disable it when it conflicts with Manami.
+- Support for Nyaa and some of its mirrors.
+
+## What's new in v4.1
+
+- Hanken Grotesk is the new default typeface.
+- A dedicated font picker makes it easy to switch between Hanken Grotesk, Geist, Inter, and a custom font.
+- The stylesheet has been refactored around reusable helpers, keeping its visual behavior consistent and making future changes easier to maintain.
+
+## Customization
+
+Open Manami's configuration panel from Stylus to shape the theme without editing its source.
+
+| Area | Options |
+| --- | --- |
+| Colors | Base color, automatic base-color regulation, and accent color |
+| Background | No image, bundled presets, or a custom image URL |
+| Glass effect | Panel opacity and background blur |
+| Images | Saturation and brightness controls |
+| Surfaces | Sharp or rounded corners, plus optional shadows |
+| Torrent list | Default or compact density, stripes, status colors, and hover highlighting |
+| Comments | Default or compact layout, with circle, square, or squircle avatars |
+| Navigation | Sticky navbar and thin scrollbar toggles |
+| Links | Lighten, underline, or both on hover |
+| Layout | Optional desktop width override from 1280 px to 1900 px |
+| Typography | Hanken Grotesk, Geist, Inter, or a custom font, with configurable weight and style |
+| Extras | Show or hide explicit links and the userstyle attribution |
+
+Background presets can be combined with translucent, blurred panels for a glass-like appearance, while the default configuration remains a simple matte theme.
+
+## Compatibility
+
+Manami is written for [Stylus](https://github.com/openstyles/stylus) and uses its Stylus preprocessor and configurable userstyle variables. For the intended appearance, leave Nyaa's own dark theme disabled; Manami will show a warning and recovery button if both themes are active.
+
+## Source
+
+The complete userstyle lives in [`nyaa.si.user.css`](nyaa.si.user.css) at the repository root. UserStyles.world is the recommended installation method; the raw source is also available for direct installation and review.
+
+Automatic updates are enabled through the `@updateURL` embedded in the userstyle metadata. Stylus can check the repository's raw stylesheet and apply new releases without requiring a manual reinstall.
+
+## License
+
+[WTFPL](LICENSE)
