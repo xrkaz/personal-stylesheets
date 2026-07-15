@@ -29,4 +29,4 @@ Open Manami's configuration panel in Stylus to change these options without edit
 
 ## Compatibility
 
-Manami requires Stylus because it uses the Stylus preprocessor and userstyle variables. Disable Nyaa's built-in dark theme to avoid conflicts; Manami displays a warning and recovery button when both themes are active.
+Manami requires the [Stylus userstyles manager](https://github.com/openstyles/stylus); other managers do not support its [Stylus preprocessor](https://stylus-lang.com/) code or userstyle variables. Disable Nyaa's built-in dark theme to avoid conflicts; Manami displays a warning and recovery button when both themes are active.
