@@ -26,7 +26,3 @@ Updates are delivered automatically, provided the userstyle's code remains unedi
 - Customizable comment layouts, avatar shapes, link behavior, and typography, with Hanken Grotesk, Geist, Inter, and custom font support.
 
 Open Manami's configuration panel in Stylus to change these options without editing the source.
-
-## Compatibility
-
-Manami requires the [Stylus userstyles manager](https://github.com/openstyles/stylus); other managers do not support its [Stylus preprocessor](https://stylus-lang.com/) code or userstyle variables. Disable Nyaa's built-in dark theme to avoid conflicts; Manami displays a warning and recovery button when both themes are active.
